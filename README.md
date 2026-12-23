@@ -16,7 +16,9 @@ Sidra Pro is an Arabic and Latin TrueType family with nine upright weights, from
 
 ## Installation
 
-Download the font ZIP from [Releases](https://github.com/Orvana-Hotels/sidra-pro/releases/latest), install the nine TTF files, and reopen your design app.
+**Latest release: [Sidra Pro V.1.2](https://github.com/Orvana-Hotels/sidra-pro/releases/latest)**
+
+Download [Sidra-Pro-V1.2.zip](https://github.com/Orvana-Hotels/sidra-pro/releases/download/v1.2/Sidra-Pro-V1.2.zip), install the nine TTF files, and reopen your design app.
 
 ## License
 
